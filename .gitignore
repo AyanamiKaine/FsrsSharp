@@ -1,0 +1,99 @@
+# Visual Studio / .NET Core / Rider / VS Code common ignores
+
+### Visual Studio
+.vs/
+.vscode/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+### Build output
+[Bb]in/
+[Oo]bj/
+out/
+
+### Rider
+.idea/
+*.sln.iml
+
+### NuGet
+# NuGet packages
+*.nupkg
+# The packages folder can be ignored because of PackageReference restore
+packages/
+
+### Symbol and debug files
+*.pdb
+*.mdb
+*.opendb
+
+### Test output
+TestResults/
+*.trx
+*.coverage
+coverage*.xml
+
+### Build artifacts
+artifacts/
+project.lock.json
+project.fragment.lock.json
+
+### ASP.NET Scaffolding
+ScaffoldingReadMe.txt
+
+### Local app settings (secrets)
+local.settings.json
+
+### StyleCop
+StyleCopReport.xml
+
+### Rider caches
+/.idea
+
+### DotCover and other coverage tools
+*.dotCover
+*.ncrunch*
+_ReSharper*/
+*.ReSharper*/
+
+### VS Code workspace
+*.code-workspace
+
+### OS generated files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+*.DS_Store
+
+### Temporary files
+*.tmp
+*.temp
+~$*
+
+# Ignore generated NuGet packages
+'targets/'
+
+# User-specific files
+*.rsuser
+*.suo
+*.user
+*.userprefs
+
+# Ignore publish output
+publish/
+
+# Rider
+/.idea/
+
+# JetBrains Rider local history
+.idea/**/localHistory
+
+# dotnet tool manifest
+/.config/dotnet-tools.json
+
+# Coverage
+coverage/**
+
+# Backup files
+*.bak
